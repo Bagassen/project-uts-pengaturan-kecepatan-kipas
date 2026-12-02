@@ -21,3 +21,22 @@ Dalam penggunaan sehari-hari, pengaturan kipas angin umumnya masih dilakukan sec
 Melalui pembuatan program menggunakan bahasa Java, sistem dirancang untuk menerima input suhu ruangan dan mengolahnya menggunakan struktur percabangan if-else. Hasil pengolahan tersebut digunakan untuk menentukan kondisi kipas, mulai dari mati, rendah, sedang, hingga tinggi.
 
 Pembuatan program ini diharapkan dapat menjadi contoh penerapan algoritma dan pemrograman dalam kehidupan sehari-hari, khususnya pada bidang Teknik Elektro yang berkaitan dengan sistem kendali peralatan elektronik.
+
+1. Mulai.
+2. Deklarasikan variabel suhu bertipe double dan kecepatan bertipe String.
+3. Tampilkan judul program Sistem Pengaturan Kecepatan Kipas Berdasarkan Suhu Ruang.
+4. Masukkan nilai suhu ruangan melalui keyboard.
+5. Periksa apakah suhu kurang dari 20°C.
+6. Jika ya, atur kecepatan kipas menjadi mati.
+7. Jika tidak, periksa apakah suhu kurang dari 25°C.
+8. Jika ya, atur kecepatan kipas menjadi rendah.
+9. Jika tidak, periksa apakah suhu kurang dari 30°C.
+10. Jika ya, atur kecepatan kipas menjadi sedang.
+11. Jika tidak, atur kecepatan kipas menjadi tinggi.
+12. Tampilkan suhu ruangan dan kecepatan kipas yang telah ditentukan.
+13. Tampilkan pesan bahwa pengaturan kipas telah selesai.
+14. Tutup input Scanner.
+15. Selesai.
+
+<img width="904" height="1296" alt="image" src="https://github.com/user-attachments/assets/0ddbead4-af7e-40bc-abe1-2bf83568df0c" />
+
